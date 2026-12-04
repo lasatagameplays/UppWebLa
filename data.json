@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-04T06:40:59Z",
+  "last_check": "2026-12-04T06:45:47Z",
   "api_info": {
     "status": "ok",
     "count": 4,
@@ -39,16 +39,16 @@
       ],
       "regions": {
         "US": {
-          "status": "DOWN",
-          "latency": 572
+          "status": "UP",
+          "latency": 277
         },
         "EU": {
           "status": "UP",
-          "latency": 43
+          "latency": 29
         },
         "ASIA": {
-          "status": "DOWN",
-          "latency": 1065
+          "status": "UP",
+          "latency": 633
         }
       },
       "history_file": "history/web-principal/web-principal.json"
@@ -87,15 +87,15 @@
       "regions": {
         "US": {
           "status": "UP",
-          "latency": 370
+          "latency": 357
         },
         "EU": {
           "status": "UP",
-          "latency": 85
+          "latency": 26
         },
         "ASIA": {
           "status": "UP",
-          "latency": 829
+          "latency": 880
         }
       },
       "history_file": "history/nube-privada/nube-privada.json"
@@ -133,16 +133,16 @@
       ],
       "regions": {
         "US": {
-          "status": "DOWN",
-          "latency": 364
+          "status": "UP",
+          "latency": 410
         },
         "EU": {
-          "status": "DOWN",
-          "latency": 119
+          "status": "UP",
+          "latency": 134
         },
         "ASIA": {
-          "status": "DOWN",
-          "latency": 741
+          "status": "UP",
+          "latency": 790
         }
       },
       "history_file": "history/webmail/webmail.json"
@@ -181,15 +181,15 @@
       "regions": {
         "US": {
           "status": "UP",
-          "latency": 489
+          "latency": 335
         },
         "EU": {
-          "status": "DOWN",
-          "latency": 0
+          "status": "UP",
+          "latency": 114
         },
         "ASIA": {
           "status": "UP",
-          "latency": 869
+          "latency": 818
         }
       },
       "history_file": "history/server-s1/server-s1.json"
