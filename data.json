@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-17T04:40:50Z",
+  "last_check": "2026-12-17T04:45:52Z",
   "api_info": {
     "status": "ok",
     "count": 4,
@@ -40,15 +40,15 @@
       "regions": {
         "US": {
           "status": "UP",
-          "latency": 530
+          "latency": 611
         },
         "EU": {
           "status": "UP",
-          "latency": 104
+          "latency": 93
         },
         "ASIA": {
           "status": "UP",
-          "latency": 1105
+          "latency": 1676
         }
       },
       "history_file": "history/web-principal/web-principal.json"
@@ -87,15 +87,15 @@
       "regions": {
         "US": {
           "status": "UP",
-          "latency": 478
+          "latency": 373
         },
         "EU": {
           "status": "UP",
-          "latency": 34
+          "latency": 94
         },
         "ASIA": {
           "status": "UP",
-          "latency": 570
+          "latency": 792
         }
       },
       "history_file": "history/nube-privada/nube-privada.json"
@@ -134,15 +134,15 @@
       "regions": {
         "US": {
           "status": "UP",
-          "latency": 418
+          "latency": 579
         },
         "EU": {
           "status": "UP",
-          "latency": 73
+          "latency": 252
         },
         "ASIA": {
           "status": "UP",
-          "latency": 831
+          "latency": 816
         }
       },
       "history_file": "history/webmail/webmail.json"
@@ -181,15 +181,15 @@
       "regions": {
         "US": {
           "status": "UP",
-          "latency": 356
+          "latency": 336
         },
         "EU": {
           "status": "UP",
-          "latency": 38
+          "latency": 44
         },
         "ASIA": {
           "status": "UP",
-          "latency": 1134
+          "latency": 809
         }
       },
       "history_file": "history/server-s1/server-s1.json"
